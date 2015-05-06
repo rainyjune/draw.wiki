@@ -1,3 +1,4 @@
+  * Mouse support
   1. Color
   2. styleWidth
   3. Upload
